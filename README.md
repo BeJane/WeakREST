@@ -172,9 +172,6 @@ done
 
 ## Weakly-Supervised (Block)
 ```shell
-
-```shell
-
 for item  in  'capsule'   'transistor'  'screw' 'hazelnut' 'cable'  'pill'  'bottle'  'metal_nut' 'zipper' 'toothbrush'; do
   
 
