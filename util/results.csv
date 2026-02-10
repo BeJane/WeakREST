@@ -1,0 +1,5 @@
+Dataset,AP,PRO,pixel_AUROC,image_AUROC,iteration
+brain,22.14,81.76,96.54,93.65,7000.0
+liver,29.85,88.42,97.39,58.91,7000.0
+retinal,70.39,83.25,95.87,90.39,7000.0
+Average,40.80,84.48,96.60,80.98,7000.0
